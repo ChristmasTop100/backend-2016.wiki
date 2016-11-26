@@ -26,7 +26,7 @@ Createsession (email, password)
 
 Example:
 mutation {
-  CreateSession(email: "yaron.tal@oneshoe.nl", password:"test") {
+  CreateSession(email: "user@example.com", password:"test") {
     token, error
   }
 }
