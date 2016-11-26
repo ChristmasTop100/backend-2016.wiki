@@ -1,3 +1,5 @@
+### Queries
+
 Users
  - id (string)
  - name (string)
@@ -16,3 +18,15 @@ Votes
  - score (int)
  - users (single user type)
  - songs (single song type)
+
+### Mutations
+Createsession (email, password)
+ - token (string) (JWT token)
+ - error (string) (Only used if something goes wrong with the login)
+
+Example:
+mutation {
+  CreateSession(email: "yaron.tal@oneshoe.nl", password:"test") {
+    token, error
+  }
+}
