@@ -21,10 +21,9 @@ Votes
 
 ### Mutations
 Createsession (email, password)
- - token (string) (JWT token)
- - error (string) (Only used if something goes wrong with the login)
+ - token (string) (JWT token)]
 
-When somethign went wrong, there is no output, otherwise the updated vote is returned.
+When something went wrong, an error will be returned, otherwise the updated vote is returned.
 Score needs to be between 0 and 100, and the total score of all votes combined (except for the previous vote on the same song_id) can not exceed 100.
 UpdateVote (song_id, score)
  - song_id (int)
@@ -35,6 +34,6 @@ UpdateVote (song_id, score)
 Example:
 mutation {
   CreateSession(email: "user@example.com", password:"test") {
-    token, error
+    token
   }
 }
