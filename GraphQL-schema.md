@@ -24,7 +24,8 @@ Createsession (email, password)
  - token (string) (JWT token)]
  - user (user object, same as users queries)
 
-UpdateUser (password)
+Either be logged in or provide an email and login token to update the password.
+UpdateUser (password, email, token)
  - name
  - id
 
